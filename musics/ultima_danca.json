@@ -1,0 +1,65 @@
+{
+  "blocks": [
+    {
+      "lines": [
+        { "text": "Eu sabia, ia ser nossa última dança", "delay_char": 0.06, "delay_line": 0.05 },
+        { "text": "(última dança)", "delay_char": 0.07, "delay_line": 0.03 },
+        { "text": "Foi embora sem eu ver", "delay_char": 0.09, "delay_line": 0.03 }
+      ]
+    },
+    {
+      "lines": [
+        { "text": "Igual a minha", "delay_char": 0.07, "delay_line": 0.03},
+        { "text": "infância", "delay_char": 0.07, "delay_line": 0.04}
+      ]
+    },
+    {
+      "lines": [
+        { "text": "Só me liga quando ela quer transa", "delay_char": 0.06, "delay_line": 0.06},
+        { "text": "Deu saudade, então ela me chama", "delay_char": 0.09, "delay_line": 0.07},
+        { "text": "Deve ser tão triste", "delay_char": 0.09, "delay_line": 0.06}
+      ]
+    },
+    {
+      "lines": [
+        { "text": "Dançar nos braços de quem", "delay_char": 0.06, "delay_line": 0.07},
+        { "text": "não te AMA", "delay_char": 0.06, "delay_line": 0.05, "color": "255;0;0" }
+      ]
+    },
+    {
+      "lines": [
+        { "text": "Dormir em outros lugares", "delay_char": 0.06, "delay_line": 0.11},
+        { "text": "E lembrar da minha cama", "delay_char": 0.06, "delay_line": 0.13},
+        { "text": "Pediu meu último pedaço", "delay_char": 0.06, "delay_line": 0.15}
+      ]
+    },
+    {
+      "lines": [
+        { "text": "E eu te disse:", "delay_char": 0.06, "delay_line": 0.09},
+        { "text": "Toma", "delay_char": 0.06, "delay_line": 0.9, "color": "255;255;255" }
+      ]
+    },
+    {
+      "lines": [
+        { "text": "Garota, cê tá em pedaços", "delay_char": 0.07, "delay_line": 0.13},
+        { "text": "Por que ainda se apaixona?", "delay_char": 0.06, "delay_line": 0.06},
+        { "text": "O amor exige muito", "delay_char": 0.09, "delay_line": 0.10}
+      ]
+    },
+    {
+      "lines": [
+        { "text": "E você não tem", "delay_char": 0.09, "delay_line": 0.09},
+        { "text": "Nada, (tem nada)", "delay_char": 0.07, "delay_line": 4.5, "color": "255;255;255" }
+      ]
+    },
+    {
+      "lines": [
+        { "text": "Então, pela última vez eu te digo, garota", "delay_char": 0.1, "delay_line": 0.07 },
+        { "text": "Dance", "delay_char": 0.06, "delay_line": 2.0, "color": "255;255;0" },
+        { "text": "Dance", "delay_char": 0.06, "delay_line": 2.0, "color": "255;255;0" },
+        { "text": "Só não dance como se não fosse", "delay_char": 0.07, "delay_line": 0.08 },
+        { "text": "Minha", "delay_char": 0.06, "delay_line": 0.06,"color": "255;105;180"  }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "blocks": [
+    {
+      "lines": [
+        {
+          "text": "And I won't knock, won't ring no bells",
+          "delay_char": 0.09,
+          "delay_line": 1.0,
+          "color": "255;255;255"
+        },
+        {
+          "text": "You just float that bottom up in the air",
+          "delay_char": 0.09,
+          "delay_line": 1.0,
+          "color": "255;255;255"
+        },
+        {
+          "text": "I'll get you hot, I know you, oh-so well",
+          "delay_char": 0.09,
+          "delay_line": 1.0,
+          "color": "255;255;255"
+        },
+        {
+          "text": "And when I walk in, all that I wanna hear",
+          "delay_char": 0.09,
+          "delay_line": 1.0,
+          "color": "255;255;255"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "text": "Is you say, \"Daddy's home, home for me\"",
+          "delay_char": 0.09,
+          "delay_line": 1.0,
+          "color": "255;105;180"
+        },
+        {
+          "text": "And I know you've been waiting for this loving all day",
+          "delay_char": 0.09,
+          "delay_line": 1.0,
+          "color": "255;255;255"
+        },
+        {
+          "text": "You know your daddy's home and it's time to play",
+          "delay_char": 0.09,
+          "delay_line": 1.0,
+          "color": "255;255;255"
+        },
+        {
+          "text": "So you ain't got to give my loving away",
+          "delay_char": 0.09,
+          "delay_line": 1.0,
+          "color": "255;255;255"
+        }
+      ]
+    }
+  ]
+}
