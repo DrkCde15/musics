@@ -36,5 +36,5 @@ def typewriter(json_path):
         print()
 
 if __name__ == "__main__":
-    caminho_json = "./ultima_danca.json"
+    caminho_json = "./musics/ultima_danca.json"
     typewriter(caminho_json)
